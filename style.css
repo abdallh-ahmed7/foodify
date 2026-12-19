@@ -913,3 +913,12 @@ body.has-cart-bar .to-top{bottom:146px}
 .fx-next:hover{background:var(--surface3)}.fx-next:active{transform:scale(.97)}
 input.fx-valid{border-color:var(--ok)!important}
 @media(prefers-reduced-motion:reduce){.pal,.pal-box,.mini-step.pop{animation:none!important;transition:none!important}}
+
+/* mobile sticky fixes (phone test 2026-12-20) */
+@media(max-width:959px){
+  .rating-panel{position:static}
+  .summary-card{position:static}
+}
+@media(max-width:640px){
+  .menu-toolbar{position:static}
+}
