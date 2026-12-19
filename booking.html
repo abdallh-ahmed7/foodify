@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F7F4EE">
+<title>حجز ترابيزة — Foodify</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23B4552D'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%23F7F4EE'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="booking">
+<header class="site-header" id="site-header"></header>
+<main class="wrap booking-wrap">
+  <div class="page-head"><h1 data-i18n="bookingTitle">احجز ترابيزة</h1><p data-i18n="bookingSub">اختار اليوم والوقت.</p></div>
+  <div id="booking-done"></div>
+  <div class="booking-grid">
+    <form class="panel booking-form" id="booking-form" novalidate>
+      <h2 data-i18n="bookingFormTitle">تفاصيل الحجز</h2>
+      <div class="field"><label for="b-name" data-i18n="name">الاسم</label>
+        <input id="b-name" autocomplete="name" placeholder="اسمك بالكامل"></div>
+      <div class="field"><label for="b-phone" data-i18n="mobile">رقم الموبايل</label>
+        <input id="b-phone" inputmode="tel" dir="ltr" autocomplete="tel" placeholder="01xxxxxxxxx"></div>
+      <div class="field"><label data-i18n="partySize">عدد الأفراد</label>
+        <div class="party-stepper">
+          <button type="button" id="party-dec" aria-label="-">−</button>
+          <span class="ps-val" id="party-val">2</span>
+          <button type="button" id="party-inc" aria-label="+">+</button>
+          <span class="tiny muted" data-i18n="guests">أفراد</span>
+        </div></div>
+      <div class="field"><label data-i18n="dateLabel">اليوم</label><div class="day-strip" id="day-strip"></div></div>
+      <div class="field"><label data-i18n="timeLabel">الوقت</label><div class="slots" id="slots"></div></div>
+      <div class="field"><label for="b-notes" data-i18n="notesOptional">ملاحظات (اختياري)</label>
+        <textarea id="b-notes" rows="2" placeholder="مثلاً: ترابيزة جنب الشباك"></textarea></div>
+      <div class="booking-summary" id="booking-summary"></div>
+      <p class="error" id="booking-error" style="display:none"></p>
+      <button class="btn block lg" type="submit" data-i18n="bookingBtn">احجز الترابيزة</button>
+    </form>
+    <aside class="booking-info">
+      <h2 style="font-size:1.2rem;margin-bottom:14px" data-i18n="bookingInfoTitle">قبل ما تيجي</h2>
+      <ul id="booking-info-list"></ul>
+      <div style="margin-top:18px;padding-top:16px;border-top:1px solid var(--line)">
+        <div class="tiny muted" data-i18n="footerHoursValue">يوميًا من 10 ص لـ 2 ص</div>
+        <a class="btn ghost block sm" style="margin-top:10px" href="https://wa.me/201286995052" target="_blank" rel="noopener" data-i18n="ctaWa">كلمنا على واتساب</a>
+      </div>
+    </aside>
+  </div>
+</main>
+<footer class="site-footer" id="site-footer"></footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
