@@ -73,7 +73,7 @@ ar: {
   orderNumber:'رقم الطلب', tlReceived:'استلمناه', tlPreparing:'بيتحضر', tlOnWay:'في الطريق', tlDelivered:'اتسلم',
   confirmWa:'أكد على واتساب', orderHistory:'سجل الطلبات', noOrders:'لسه مفيش طلبات على الجهاز ده.',
   orderPlaced:'طلبك اتحفظ', deliveryTo:'التوصيل لـ', payCash:'كاش عند الاستلام', clearHistory:'امسح السجل', historyCleared:'سجل الطلبات اتمسح',
-  orderItems:'{n} صنف', statusReceived:'اتستلم', statusPreparing:'بيتحضر', statusOnWay:'في الطريق', statusDelivered:'اتسلم',
+  orderItems:'{n} صنف', statusReceived:'اتستلم', statusPreparing:'بيتحضر', statusOnWay:'في الطريق', statusDelivered:'اتسلم', statusEstimated:'حالة تقديرية حسب الوقت، مش تحديث حي من المطعم', storageFull:'مساحة التخزين على جهازك مليانة، فآخر تغيير ممكن ما يتحفظش', demoReview:'تجريبي', contactWa:'ابعت على واتساب',
   savedAddressToast:'العنوان اتحفظ', requiredField:'الحقل ده مطلوب',
 
   bookingTitle:'احجز ترابيزة', bookingSub:'اختار اليوم والوقت وعدد الأفراد، وإحنا نحجزلك.',
@@ -88,24 +88,24 @@ ar: {
   bookingInfo2:'للمجموعات فوق 10 أفراد كلمنا على واتساب الأول.', bookingInfo3:'المواعيد المتاحة كل نص ساعة من 12 الضهر لـ 11 بالليل.',
   bookingInfo4:'الحجز مجاني ومش محتاج أي دفع مقدم.', slotTaken:'محجوز', guests:'أفراد',
 
-  reviewsTitle:'التقييمات', reviewsSub:'آراء عملاء Foodify الحقيقيين.', avgRating:'متوسط التقييم', basedOn:'من {n} تقييم',
+  reviewsTitle:'التقييمات', reviewsSub:'تقييمات تجريبية للعرض، وتقييمك بيتحفظ على جهازك بس.', avgRating:'متوسط التقييم', basedOn:'من {n} تقييم',
   writeReview:'اكتب تقييمك', yourRating:'تقييمك', reviewPh:'قولنا رأيك في الأكل أو التوصيل…', reviewName:'اسمك',
   reviewNamePh:'اسمك أو لقبك', publishReview:'انشر التقييم', errReview:'اكتب اسمك وتقييم قصير من فضلك.', thanksReview:'شكرًا على تقييمك',
   helpful:'مفيد', helpfulThanks:'شكرًا، اتسجل تصويتك', filterAll:'كل التقييمات', sortNewest:'الأحدث', sortHighest:'الأعلى تقييمًا', sortLowest:'الأقل تقييمًا',
-  reviewsCount:'{n} تقييم', noReviews:'مفيش تقييمات بالفلتر ده.', reviewAdded:'تقييمك اتنشر', rate1:'ضعيف', rate2:'مقبول', rate3:'كويس', rate4:'حلو جدًا', rate5:'ممتاز',
+  reviewsCount:'{n} تقييم', noReviews:'مفيش تقييمات بالفلتر ده.', reviewAdded:'تقييمك اتحفظ على جهازك', rate1:'ضعيف', rate2:'مقبول', rate3:'كويس', rate4:'حلو جدًا', rate5:'ممتاز',
 
   contactTitle:'تواصل معانا', contactSub:'سؤال، شكوى، اقتراح، أو حجز لمجموعة كبيرة — إحنا سامعينك.',
   callUs:'اتصل بينا', whatsapp:'واتساب', hours:'مواعيد العمل', addressCard:'العنوان', addressValue:'القاهرة، مصر — التوصيل للقاهرة والجيزة بس',
   copy:'انسخ', copied:'اتنسخ', subject:'موضوع الرسالة', subjectGeneral:'استفسار', subjectComplaint:'شكوى', subjectSuggestion:'اقتراح', subjectCatering:'حجز مجموعة',
   message:'الرسالة', messagePh:'اكتب رسالتك بالتفصيل…', email:'الإيميل', emailPh:'name@example.com', sendMessage:'ابعت الرسالة',
-  errEmail:'اكتب إيميل صحيح.', errMessage:'اكتب رسالة أطول شوية من فضلك.', contactDoneTitle:'وصلتنا رسالتك',
-  contactDoneText:'شكرًا يا {name}، هنرد عليك على {email} في أقرب وقت.', faqTitle:'أسئلة متكررة',
+  errEmail:'اكتب إيميل صحيح.', errMessage:'اكتب رسالة أطول شوية من فضلك.', contactDoneTitle:'رسالتك جاهزة للإرسال على واتساب',
+  contactDoneText:'شكرًا يا {name}. دوس الزرار اللي تحت عشان تبعت رسالتك على واتساب، لأن الموقع نفسه مش بيبعت إيميلات.', faqTitle:'أسئلة متكررة',
   faq1q:'بتوصلوا لفين؟', faq1a:'القاهرة والجيزة بس، بمناطق محددة ورسوم توصيل مختلفة لكل منطقة بتظهرلك في إتمام الطلب.',
   faq2q:'الدفع إزاي؟', faq2a:'كاش عند الاستلام. النسخة التجريبية دي مش بتسحب أي فلوس، وبتأكد الطلب على واتساب.',
   faq3q:'الحد الأدنى للطلب كام؟', faq3a:'150 EGP من غير رسوم التوصيل، والتوصيل مجاني للطلبات اللي تعدي 800 EGP بعد الخصم.',
   faq4q:'بتاخدوا قد إيه؟', faq4a:'من 30 لـ 90 دقيقة حسب المنطقة. الوقت المتوقع بيظهرلك قبل ما تأكد الطلب.',
   faq5q:'ينفع ألغي الطلب؟', faq5a:'كلمنا على واتساب في أسرع وقت وقبل ما الطلب يطلع من المطبخ، وهنلغيه من غير أي رسوم.',
-  responseTime:'بنرد عادة في أقل من ساعة خلال مواعيد العمل.', mapNote:'التوصيل متاح في القاهرة والجيزة فقط',
+  responseTime:'الإرسال بيتم من واتساب بتاعك.', mapNote:'التوصيل متاح في القاهرة والجيزة فقط',
 
   toastAdded:'{name} اتضاف للسلة', toastRemoved:'{name} اتشال', toastCartCleared:'السلة اتفضّت', toastCopied:'اتنسخ',
   toastFav:'اتضاف للمفضلة', toastUnfav:'اتشال من المفضلة', toastLink:'اللينك اتنسخ'
@@ -183,7 +183,7 @@ en: {
   orderNumber:'Order number', tlReceived:'Received', tlPreparing:'Preparing', tlOnWay:'On the way', tlDelivered:'Delivered',
   confirmWa:'Confirm on WhatsApp', orderHistory:'Order history', noOrders:'No orders on this device yet.',
   orderPlaced:'Order saved', deliveryTo:'Delivering to', payCash:'Cash on delivery', clearHistory:'Clear history', historyCleared:'Order history cleared',
-  orderItems:'{n} items', statusReceived:'Received', statusPreparing:'Preparing', statusOnWay:'On the way', statusDelivered:'Delivered',
+  orderItems:'{n} items', statusReceived:'Received', statusPreparing:'Preparing', statusOnWay:'On the way', statusDelivered:'Delivered', statusEstimated:'Estimated status by time, not a live update from the restaurant', storageFull:'Device storage is full, so the last change may not be saved', demoReview:'Demo', contactWa:'Send on WhatsApp',
   savedAddressToast:'Address saved', requiredField:'This field is required',
 
   bookingTitle:'Book a table', bookingSub:'Pick a day, a time and how many of you, and we will hold the table.',
@@ -198,24 +198,24 @@ en: {
   bookingInfo2:'For groups over 10, message us on WhatsApp first.', bookingInfo3:'Slots are every half hour from 12 PM to 11 PM.',
   bookingInfo4:'Booking is free, no deposit needed.', slotTaken:'Booked', guests:'guests',
 
-  reviewsTitle:'Reviews', reviewsSub:'What real Foodify customers say.', avgRating:'Average rating', basedOn:'from {n} reviews',
+  reviewsTitle:'Reviews', reviewsSub:'Demo reviews for display; your review is saved on this device only.', avgRating:'Average rating', basedOn:'from {n} reviews',
   writeReview:'Write a review', yourRating:'Your rating', reviewPh:'Tell us about the food or the delivery…', reviewName:'Your name',
   reviewNamePh:'Your name or nickname', publishReview:'Publish review', errReview:'Please add your name and a short review.', thanksReview:'Thanks for your review',
   helpful:'Helpful', helpfulThanks:'Thanks, your vote is saved', filterAll:'All reviews', sortNewest:'Newest', sortHighest:'Highest rated', sortLowest:'Lowest rated',
-  reviewsCount:'{n} reviews', noReviews:'No reviews match that filter.', reviewAdded:'Your review is live', rate1:'Poor', rate2:'Fair', rate3:'Good', rate4:'Great', rate5:'Excellent',
+  reviewsCount:'{n} reviews', noReviews:'No reviews match that filter.', reviewAdded:'Your review was saved on this device', rate1:'Poor', rate2:'Fair', rate3:'Good', rate4:'Great', rate5:'Excellent',
 
   contactTitle:'Contact us', contactSub:'A question, a complaint, an idea, or a big group booking — we are listening.',
   callUs:'Call us', whatsapp:'WhatsApp', hours:'Opening hours', addressCard:'Address', addressValue:'Cairo, Egypt — delivery across Cairo and Giza only',
   copy:'Copy', copied:'Copied', subject:'Subject', subjectGeneral:'Question', subjectComplaint:'Complaint', subjectSuggestion:'Suggestion', subjectCatering:'Group booking',
   message:'Message', messagePh:'Write your message in detail…', email:'Email', emailPh:'name@example.com', sendMessage:'Send message',
-  errEmail:'Enter a valid email.', errMessage:'Please write a slightly longer message.', contactDoneTitle:'Message received',
-  contactDoneText:'Thanks {name}, we will reply to {email} as soon as we can.', faqTitle:'Frequently asked',
+  errEmail:'Enter a valid email.', errMessage:'Please write a slightly longer message.', contactDoneTitle:'Your message is ready to send on WhatsApp',
+  contactDoneText:'Thanks {name}. Tap the button below to send your message on WhatsApp; this site does not send email.', faqTitle:'Frequently asked',
   faq1q:'Where do you deliver?', faq1a:'Cairo and Giza only, by area, with a different fee for each area shown at checkout.',
   faq2q:'How do I pay?', faq2a:'Cash on delivery. This demo never charges anything and confirms the order on WhatsApp.',
   faq3q:'What is the minimum order?', faq3a:'150 EGP before delivery, and delivery is free on orders over 800 EGP after discount.',
   faq4q:'How long does delivery take?', faq4a:'30 to 90 minutes depending on the area. The estimate shows before you confirm.',
   faq5q:'Can I cancel an order?', faq5a:'Message us on WhatsApp as soon as you can, before it leaves the kitchen, and we cancel it free.',
-  responseTime:'We usually reply within an hour during opening times.', mapNote:'Delivery available in Cairo and Giza only',
+  responseTime:'Sending happens from your WhatsApp.', mapNote:'Delivery available in Cairo and Giza only',
 
   toastAdded:'{name} added to cart', toastRemoved:'{name} removed', toastCartCleared:'Cart cleared', toastCopied:'Copied',
   toastFav:'Saved to favorites', toastUnfav:'Removed from favorites', toastLink:'Link copied'
@@ -269,7 +269,7 @@ const store = {
     try { const v = localStorage.getItem('foodify:' + k); return v === null ? fb : JSON.parse(v); }
     catch { return fb; }
   },
-  set(k, v) { try { localStorage.setItem('foodify:' + k, JSON.stringify(v)); } catch {} },
+  set(k, v) { try { localStorage.setItem('foodify:' + k, JSON.stringify(v)); return true; } catch { if (typeof toast === 'function') toast(t('storageFull'), { icon:'info' }); return false; } },
   del(k) { try { localStorage.removeItem('foodify:' + k); } catch {} }
 };
 
@@ -656,18 +656,18 @@ function addToCart(id, opts = {}) {
   saveCart(); renderCart(); bumpCart();
   if (opts.btn) flyToCart(opts.btn);
   toast(t('toastAdded', { name: pname(p) }), { icon:'add', action: t('viewCart'), onAction: openDrawer });
-  if (document.body.dataset.page === 'checkout') renderCheckout?.();
+  if (document.body.dataset.page === 'checkout') refreshCheckout();
 }
 
 function setQty(id, q) {
   if (q <= 0) { delete cart[id]; } else { cart[id] = q; }
   saveCart(); renderCart();
-  if (document.body.dataset.page === 'checkout') renderCheckout?.();
+  if (document.body.dataset.page === 'checkout') refreshCheckout();
 }
 
 function removeLine(id, rowEl) {
   const p = byId(id);
-  const done = () => { delete cart[id]; saveCart(); renderCart(); if (document.body.dataset.page === 'checkout') renderCheckout?.(); };
+  const done = () => { delete cart[id]; saveCart(); renderCart(); if (document.body.dataset.page === 'checkout') refreshCheckout(); };
   if (rowEl && !REDUCED) { rowEl.classList.add('removing'); setTimeout(done, 200); } else done();
   if (p) toast(t('toastRemoved', { name: pname(p) }), { icon:'trash' });
 }
@@ -728,8 +728,10 @@ function renderCart() {
   box.innerHTML = entries.map(([id, q]) => cartLineHtml(id, q)).join('');
   bindCartLines(box);
   const sub = cartSubtotal();
+  const promo = store.get('promo', 0) || 0;
+  const afterPromo = sub - Math.round(sub * promo / 100);
   $('#cart-foot').innerHTML = `
-    ${freeBarHtml(sub)}
+    ${freeBarHtml(afterPromo)}
     <div class="cart-totals"><span>${t('subtotal')}</span><span>${money(sub)}</span></div>
     <p class="muted" style="margin-bottom:10px">${t('deliveryAtCheckout')}</p>
     <a class="btn block" href="checkout.html">${t('goCheckout')}</a>
@@ -784,7 +786,7 @@ function dishCard(p, opts = {}) {
   const fav = favorites.includes(p.id);
   const q = opts.q || '';
   const save = p.compareAtEGP ? p.compareAtEGP - p.priceEGP : 0;
-  return `<article class="dish-card reveal" data-card="${p.id}">
+  return `<article class="dish-card ${opts.enter ? 'enter' : 'reveal'}"${opts.enter ? ` style="animation-delay:${opts.delay || 0}ms"` : ''} data-card="${p.id}">
     <button class="thumb" type="button" data-view="${p.id}" aria-label="${esc(pname(p))}">
       <span class="initials">${esc(initials(pname(p)))}</span>
       <img src="${esc(p.image)}" alt="${esc(pname(p))}" loading="lazy" onerror="this.remove()">
@@ -1066,7 +1068,7 @@ function initHome() {
       tBox.innerHTML = `<div class="t-stars">${starRow(r.stars)}</div>
         <p class="testimonial-quote">«${esc(L(r.text))}»</p>
         <div class="t-person"><div class="t-avatar">${esc(initials(L(r.name)))}</div>
-          <div><strong>${esc(L(r.name))}</strong><div class="tiny muted">${t('reviewsCount', { n: 24 + ti * 7 })}</div></div>
+          <div><strong>${esc(L(r.name))}</strong><div class="tiny muted">${t('demoReview')}</div></div>
           <div class="t-nav"><div class="t-dots">${SEED_REVIEWS.map((_, i) => `<button type="button" data-t="${i}" class="${i === ti ? 'on' : ''}" aria-label="${i + 1}"></button>`).join('')}</div></div></div>`;
       $$('[data-t]', tBox).forEach(b => b.onclick = () => { ti = +b.dataset.t; paint(); });
     };
@@ -1078,16 +1080,16 @@ function initHome() {
   const oa = $('#order-again');
   const orders = store.get('orders', []);
   if (oa) {
-    if (orders.length) {
-      const last = orders[orders.length - 1];
+    const last = orders.filter(o => o && Array.isArray(o.items) && o.items.length).pop();
+    if (last) {
       oa.classList.remove('hidden');
       oa.innerHTML = `<div class="panel" style="display:flex;gap:16px;align-items:center;flex-wrap:wrap">
         <div style="flex:1;min-width:200px"><div class="tiny muted">${t('orderAgainSub')}</div>
           <h3 style="font-family:var(--serif);font-size:1.3rem;margin:4px 0">${esc(last.code)} · ${money(last.total)}</h3>
-          <div class="tiny muted">${t('orderItems', { n: last.items.reduce((a, i) => a + i.qty, 0) })}</div></div>
+          <div class="tiny muted">${t('orderItems', { n: last.items.reduce((a, i) => a + (i.qty || 0), 0) })}</div></div>
         <button class="btn" type="button" id="oa-btn">${t('reorder')}</button></div>`;
       $('#oa-btn').onclick = () => {
-        last.items.forEach(i => { if (byId(i.id)) cart[i.id] = (cart[i.id] || 0) + i.qty; });
+        last.items.forEach(i => { if (byId(i.id)) cart[i.id] = (cart[i.id] || 0) + (i.qty || 1); });
         saveCart(); renderCart(); toast(t('reordered'), { icon:'cart', action: t('viewCart'), onAction: openDrawer });
       };
     } else oa.classList.add('hidden');
@@ -1192,8 +1194,7 @@ function renderMenu() {
       syncMenuUrl(); renderFilters(); renderMenu();
     };
   } else {
-    grid.innerHTML = list.map((p, i) => dishCard(p, { q: menuState.q }).replace('class="dish-card reveal"',
-      `class="dish-card enter" style="animation-delay:${Math.min(i, 10) * 28}ms"`)).join('');
+    grid.innerHTML = list.map((p, i) => dishCard(p, { q: menuState.q, enter: true, delay: Math.min(i, 10) * 28 })).join('');
     bindCards(grid);
   }
 
@@ -1267,10 +1268,12 @@ function initMenu() {
     onScroll();
   }
 }
+function refreshCheckout() { renderSummary(); if (coStep === 3) renderReview(); }
+
 /* Foodify v2 — checkout */
 
 let coStep = 1;
-let promoPct = store.get('promo', 0) || 0;
+let promoPct = (() => { const v = Number(store.get('promo', 0)); return Number.isFinite(v) && v > 0 && v < 100 ? v : 0; })();
 let coGov = null;
 let coArea = null;
 
@@ -1431,16 +1434,16 @@ function applyPromo() {
   const input = $('#promo'); if (!input) return;
   const code = input.value.trim().toUpperCase();
   const msg = $('#promo-msg');
-  const pct = D.promoCodes[code] || 0;
+  const pct = Object.prototype.hasOwnProperty.call(D.promoCodes, code) ? D.promoCodes[code] : 0;
   if (pct) {
     promoPct = pct; store.set('promo', pct); store.set('promoCode', code);
-    if (msg) { msg.className = 'promo-msg ok'; msg.textContent = t('promoApplied', { pct }); }
     renderSummary(); renderReview();
+    const m2 = $('#promo-msg'); if (m2) { m2.className = 'promo-msg ok'; m2.textContent = t('promoApplied', { pct }); }
     toast(t('promoApplied', { pct }), { icon:'check' });
   } else {
     promoPct = 0; store.del('promo'); store.del('promoCode');
-    if (msg) { msg.className = 'promo-msg bad'; msg.textContent = t('promoInvalid'); }
     renderSummary();
+    const m2 = $('#promo-msg'); if (m2) { m2.className = 'promo-msg bad'; m2.textContent = t('promoInvalid'); }
   }
 }
 
@@ -1550,15 +1553,16 @@ function renderHistory() {
     const st = orderStatus(o);
     return `<div class="history-item" data-order="${o.code}">
       <div class="hi-main"><div class="hi-code">${esc(o.code)} <span class="status-chip ${st === 3 ? 'delivered' : st === 2 ? 'on-way' : ''}">${t(STATUS_KEY[st])}</span></div>
-        <div class="hi-sub">${new Date(o.at).toLocaleString(lang === 'ar' ? 'ar-EG-u-nu-latn' : 'en-GB', { dateStyle:'medium', timeStyle:'short' })} · ${esc(o.zoneName)} · ${t('orderItems', { n: o.items.reduce((a, i) => a + i.qty, 0) })}</div></div>
+        <div class="hi-sub">${new Date(o.at).toLocaleString(lang === 'ar' ? 'ar-EG-u-nu-latn' : 'en-GB', { dateStyle:'medium', timeStyle:'short' })} · ${esc(o.zoneName)} · ${t('orderItems', { n: (Array.isArray(o.items) ? o.items : []).reduce((a, i) => a + (i.qty || 0), 0) })}</div></div>
       <div class="hi-total">${money(o.total)}</div>
       <button class="pill" type="button" data-reorder="${o.code}">${t('reorder')}</button></div>`;
   }).join('')}</div>
+  <p class="tiny muted" style="margin-top:10px">${t('statusEstimated')}</p>
   <button class="clear-all" type="button" id="clear-history" style="margin-top:12px">${t('clearHistory')}</button>`;
   $$('[data-reorder]', box).forEach(b => b.onclick = () => {
     const o = orders.find(x => x.code === b.dataset.reorder);
     if (!o) return;
-    o.items.forEach(i => { if (byId(i.id)) cart[i.id] = (cart[i.id] || 0) + i.qty; });
+    (Array.isArray(o.items) ? o.items : []).forEach(i => { if (byId(i.id)) cart[i.id] = (cart[i.id] || 0) + (i.qty || 1); });
     saveCart(); toast(t('reordered'), { icon:'cart', action: t('viewCart'), onAction: openDrawer });
     initCheckout();
   });
@@ -1620,6 +1624,7 @@ function showConfirmation(order) {
         <div class="confirm-code">${t('orderNumber')}: ${esc(order.code)}</div></div></div>
     <p class="muted">${t('confirmationSub', { code: esc(order.code), phone: esc(order.phone) })}</p>
     <div id="confirm-timeline">${timelineHtml(orderStatus(order))}</div>
+    <p class="tiny muted">${t('statusEstimated')}</p>
     <div class="review-block"><h4>${t('orderSummary')}</h4>
       ${order.items.map(i => `<div class="rb-line"><span>${i.qty} × ${esc(L(i.name))}</span><span>${money(i.priceEGP * i.qty)}</span></div>`).join('')}
       <div class="rb-line"><span>${t('deliveryLabel', { area: esc(order.zoneName) })}</span><span>${order.freeDelivery ? t('freeLabel') : money(order.fee)}</span></div>
@@ -1666,10 +1671,9 @@ function slotList() {
 }
 
 function slotBooked(dateISO, time) {
-  let h = 0;
-  const s = dateISO + time;
-  for (let i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) % 997;
-  return h % 7 === 0;
+  const when = new Date(`${dateISO}T${time}:00`);
+  if (when <= new Date()) return true;
+  return store.get('bookings', []).some(b => b.date === dateISO && b.time === time);
 }
 
 function bookingDateLabel(d) {
@@ -1810,7 +1814,7 @@ function renderReviewList() {
   const helpful = store.get('helpful', {});
   box.innerHTML = list.length ? list.map((r, i) => `<article class="review-card" style="animation-delay:${Math.min(i, 8) * 40}ms">
       <div class="review-head"><div class="review-avatar">${esc(initials(L(r.name)))}</div>
-        <div><div class="review-name">${esc(L(r.name))}</div><div class="review-date">${reviewDate(r.at)}</div></div>
+        <div><div class="review-name">${esc(L(r.name))}${String(r.id).startsWith('seed-') ? ` <span class="tiny muted">· ${t('demoReview')}</span>` : ''}</div><div class="review-date">${reviewDate(r.at)}</div></div>
         <div class="review-stars">${starRow(r.stars)}</div></div>
       <p class="review-text">${esc(L(r.text))}</p>
       <div class="review-foot"><button class="helpful-btn ${helpful[r.id] ? 'on' : ''}" type="button" data-helpful="${r.id}">
@@ -1969,12 +1973,13 @@ function initContact() {
       if (name.length < 2) return fail(t('errName'));
       if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return fail(t('errEmail'));
       if (body.length < 5) return fail(t('errMessage'));
-      store.set('messages', [...store.get('messages', []), { name, email, subject, msg: body, at: Date.now() }]);
+      const waText = `${t(subject)}\n${name} (${email})\n${body}`;
       $('#contact-done').innerHTML = `<div class="contact-done"><div class="confirm-top">
-        <div class="confirm-check">${icon('check')}</div>
+        <div class="confirm-check">${icon('whatsapp')}</div>
         <div><h2 style="margin-bottom:2px">${t('contactDoneTitle')}</h2>
         <div class="tiny muted">${t('responseTime')}</div></div></div>
-        <p>${t('contactDoneText', { name: esc(name), email: esc(email) })}</p></div>`;
+        <p>${t('contactDoneText', { name: esc(name), email: esc(email) })}</p>
+        <div class="order-actions"><a class="btn" target="_blank" rel="noopener" href="https://wa.me/${D.whatsappNumber}?text=${encodeURIComponent(waText)}">${icon('whatsapp')}${t('contactWa')}</a></div></div>`;
       form.reset(); if (counter) counter.textContent = '0 / 600';
       $('#contact-done').scrollIntoView({ behavior: REDUCED ? 'auto' : 'smooth', block: 'center' });
     };
@@ -2150,10 +2155,17 @@ function fxPage() {
 }
 
 /* -- earliest free slot chip (booking) + live phone check -- */
-new MutationObserver(() => {
-  fxSync();
-  const slots = $('#slots');
-  if (slots && !$('#fx-next')) slots.insertAdjacentHTML('beforebegin', `<button class="fx-next" id="fx-next" type="button">${t('fxNext')}</button>`);
+let fxQueued = false;
+new MutationObserver(muts => {
+  const relevant = muts.some(m => [...m.addedNodes].some(n => n.nodeType === 1 && (n.matches?.('.dish-card, #slots') || n.querySelector?.('.dish-card, #slots'))));
+  if (!relevant || fxQueued) return;
+  fxQueued = true;
+  requestAnimationFrame(() => {
+    fxQueued = false;
+    fxSync();
+    const slots = $('#slots');
+    if (slots && !$('#fx-next')) slots.insertAdjacentHTML('beforebegin', `<button class="fx-next" id="fx-next" type="button">${t('fxNext')}</button>`);
+  });
 }).observe(document.body, { childList: true, subtree: true });
 
 /* -- delegated events, bound once -- */
