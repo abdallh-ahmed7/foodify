@@ -92,7 +92,7 @@ ar: {
   writeReview:'اكتب تقييمك', yourRating:'تقييمك', reviewPh:'قولنا رأيك في الأكل أو التوصيل…', reviewName:'اسمك',
   reviewNamePh:'اسمك أو لقبك', publishReview:'انشر التقييم', errReview:'اكتب اسمك وتقييم قصير من فضلك.', thanksReview:'شكرًا على تقييمك',
   helpful:'مفيد', helpfulThanks:'شكرًا، اتسجل تصويتك', filterAll:'كل التقييمات', sortNewest:'الأحدث', sortHighest:'الأعلى تقييمًا', sortLowest:'الأقل تقييمًا',
-  reviewsCount:'{n} تقييم', noReviews:'مفيش تقييمات بالفلتر ده.', reviewAdded:'تقييمك اتحفظ على جهازك', rate1:'ضعيف', rate2:'مقبول', rate3:'كويس', rate4:'حلو جدًا', rate5:'ممتاز',
+  noReviews:'مفيش تقييمات بالفلتر ده.', reviewAdded:'تقييمك اتحفظ على جهازك', rate1:'ضعيف', rate2:'مقبول', rate3:'كويس', rate4:'حلو جدًا', rate5:'ممتاز',
 
   contactTitle:'تواصل معانا', contactSub:'سؤال، شكوى، اقتراح، أو حجز لمجموعة كبيرة — إحنا سامعينك.',
   callUs:'اتصل بينا', whatsapp:'واتساب', hours:'مواعيد العمل', addressCard:'العنوان', addressValue:'القاهرة، مصر — التوصيل للقاهرة والجيزة بس',
@@ -202,7 +202,7 @@ en: {
   writeReview:'Write a review', yourRating:'Your rating', reviewPh:'Tell us about the food or the delivery…', reviewName:'Your name',
   reviewNamePh:'Your name or nickname', publishReview:'Publish review', errReview:'Please add your name and a short review.', thanksReview:'Thanks for your review',
   helpful:'Helpful', helpfulThanks:'Thanks, your vote is saved', filterAll:'All reviews', sortNewest:'Newest', sortHighest:'Highest rated', sortLowest:'Lowest rated',
-  reviewsCount:'{n} reviews', noReviews:'No reviews match that filter.', reviewAdded:'Your review was saved on this device', rate1:'Poor', rate2:'Fair', rate3:'Good', rate4:'Great', rate5:'Excellent',
+  noReviews:'No reviews match that filter.', reviewAdded:'Your review was saved on this device', rate1:'Poor', rate2:'Fair', rate3:'Good', rate4:'Great', rate5:'Excellent',
 
   contactTitle:'Contact us', contactSub:'A question, a complaint, an idea, or a big group booking — we are listening.',
   callUs:'Call us', whatsapp:'WhatsApp', hours:'Opening hours', addressCard:'Address', addressValue:'Cairo, Egypt — delivery across Cairo and Giza only',
@@ -1433,7 +1433,6 @@ function renderSummary() {
 function applyPromo() {
   const input = $('#promo'); if (!input) return;
   const code = input.value.trim().toUpperCase();
-  const msg = $('#promo-msg');
   const pct = Object.prototype.hasOwnProperty.call(D.promoCodes, code) ? D.promoCodes[code] : 0;
   if (pct) {
     promoPct = pct; store.set('promo', pct); store.set('promoCode', code);
