@@ -338,9 +338,3 @@ function observeReveals(root = document) {
     else { el.classList.add('in'); el.querySelectorAll?.('[data-count]').forEach(c => { c.textContent = c.dataset.count + (c.dataset.suffix || ''); }); }
   });
 }
-
-function staggerChildren(el) {
-  const kids = Array.from(el.children);
-  kids.forEach((k, i) => { k.style.transitionDelay = Math.min(i, 8) * 55 + 'ms'; });
-  el.classList.add('in');
-}

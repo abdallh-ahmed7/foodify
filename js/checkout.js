@@ -11,14 +11,25 @@ function coSelected() {
   return { gov, area };
 }
 
+/* Pure totals: promo discount first, free delivery judged on the
+   after-promo amount (strictly over the threshold), zone fee otherwise. */
+function computeTotals(subtotal, pct, areaFeeEGP, freeDeliveryOverEGP) {
+  const discount = Math.round(subtotal * pct / 100);
+  const afterPromo = subtotal - discount;
+  const freeDelivery = afterPromo > freeDeliveryOverEGP;
+  const fee = subtotal && !freeDelivery ? areaFeeEGP : 0;
+  return { subtotal, discount, afterPromo, freeDelivery, fee, total: afterPromo + fee };
+}
+
+/* Percent for a promo code, 0 when unknown. hasOwnProperty guard so
+   inherited names like "constructor" never resolve to a value. */
+function promoPercentFor(code) {
+  return Object.prototype.hasOwnProperty.call(D.promoCodes, code) ? D.promoCodes[code] : 0;
+}
+
 function coTotals() {
   const { gov, area } = coSelected();
-  const subtotal = cartSubtotal();
-  const discount = Math.round(subtotal * promoPct / 100);
-  const afterPromo = subtotal - discount;
-  const freeDelivery = afterPromo > D.freeDeliveryOverEGP;
-  const fee = subtotal && !freeDelivery ? area.feeEGP : 0;
-  return { gov, area, subtotal, discount, afterPromo, freeDelivery, fee, total: afterPromo + fee };
+  return { gov, area, ...computeTotals(cartSubtotal(), promoPct, area.feeEGP, D.freeDeliveryOverEGP) };
 }
 
 function zoneLabel(gov, area) { return `${L(gov.name)} — ${L(area.name)}`; }
@@ -161,7 +172,7 @@ function renderSummary() {
 function applyPromo() {
   const input = $('#promo'); if (!input) return;
   const code = input.value.trim().toUpperCase();
-  const pct = Object.prototype.hasOwnProperty.call(D.promoCodes, code) ? D.promoCodes[code] : 0;
+  const pct = promoPercentFor(code);
   if (pct) {
     promoPct = pct; store.set('promo', pct); store.set('promoCode', code);
     renderSummary(); renderReview();
