@@ -280,10 +280,10 @@ body.entering{animation:pageIn .4s var(--ease-out) both}
 .add-btn svg{width:18px;height:18px}
 .dish-card .quick{
   position:absolute;inset-inline:0;bottom:0;z-index:2;display:flex;justify-content:center;padding:10px;
-  background:linear-gradient(0deg,rgba(20,10,4,.5),transparent);opacity:0;transform:translateY(10px);transition:opacity .25s,transform .25s;
+  background:linear-gradient(0deg,rgba(20,10,4,.5),transparent);opacity:0;transform:translateY(10px);transition:opacity .25s,transform .25s;pointer-events:none;
 }
 .dish-card:hover .quick{opacity:1;transform:none}
-.quick button{background:var(--surface);color:var(--ink);border-radius:999px;padding:7px 14px;font-size:.8rem;font-weight:700;box-shadow:var(--shadow-sm)}
+.quick button{pointer-events:auto;background:var(--surface);color:var(--ink);border-radius:999px;padding:7px 14px;font-size:.8rem;font-weight:700;box-shadow:var(--shadow-sm)}
 @media(hover:none){.dish-card .quick{display:none}}
 
 /* offer cards -------------------------------------------------------------- */
